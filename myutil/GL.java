@@ -1,7 +1,6 @@
 package myutil;
 
 import java.awt.*;
-import java.applet.*;
 import java.awt.image.*;
 import java.awt.FontMetrics.*;
 import java.awt.FontMetrics;
@@ -25,13 +24,13 @@ public class GL
 	static Graphics bg;
 	static Component c;
 
-	static public synchronized 
+	static public synchronized
 	void ginit(Graphics gg, int w, int h, Component cc)
 	{
 		ginit(gg, w, h, cc, true);
 	}
 
-	static public synchronized 
+	static public synchronized
 	void ginit(Graphics gg, int w, int h, Component cc, boolean dblBuffer)
 	{
 		g = gg;
@@ -63,7 +62,7 @@ public class GL
 	static public synchronized void ortho2(double xmin1, double xmax1,
 			   double ymin1, double ymax1)
 	{
-		xmin = xmin1; xmax = xmax1; 
+		xmin = xmin1; xmax = xmax1;
 		ymin = ymin1; ymax = ymax1;
 	}
 
@@ -152,7 +151,7 @@ public class GL
 		bg.fillPolygon(fp);
 	}
 
-	static public synchronized void 
+	static public synchronized void
 	drawString(String str, double xx, double yy, String xpos, String ypos)
 	{
 		int h, w;

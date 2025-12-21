@@ -5,11 +5,9 @@ import java.awt.*;
 import java.awt.print.*;
 import java.awt.event.*;
 import java.awt.Graphics.*;
-import java.applet.*;
 import java.awt.image.*;
 import java.util.*;
 import java.io.*;
-import java.net.*;
 import java.text.*;
 import java.util.Hashtable;
 import javax.swing.*;
@@ -17,7 +15,7 @@ import javax.swing.*;
 import myutil.*;
 import myutil.Format;
 
-public class Constellations3D extends Applet implements ActionListener
+public class Constellations3D extends Panel implements ActionListener, SimApp
 {
 	static StarData star[] = new StarData[10000];
 	static LineData ralines[] = new LineData[12];
@@ -188,6 +186,10 @@ public class Constellations3D extends Applet implements ActionListener
 
 	    ccl.setSize(560,560);
 	    ccr.setSize(560,560);
+	}
+
+	public void start() {
+		// No-op for this simulation
 	}
 
 	public void itemStateChanged(ItemEvent e) {
