@@ -1,6 +1,6 @@
 # Star Charts - 3D Constellation Viewer
 
-A Java application for visualizing constellations in 3D with stereoscopic parallax effects by Prof. Robert Vanderbei's work, Princeton University.
+A Java application for visualizing constellations in 3D with stereoscopic parallax effects by Prof. Robert Vanderbei, Princeton University.
 
 ## Overview
 
