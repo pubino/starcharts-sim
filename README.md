@@ -1,5 +1,7 @@
 # Star Charts - 3D Constellation Viewer
 
+Part of [Vanderbei's Java Simulations](https://github.com/pubino/vanderbei-apps) collection.
+
 A Java application for visualizing constellations in 3D with stereoscopic parallax effects by Prof. Robert Vanderbei, Princeton University.
 
 ## Overview
