@@ -1,0 +1,90 @@
+ 0.62783333 ; -33.71500000 ; Gal ; L ; Cartwheel 
+ 0.71166670 ; +41.26666670 ; Gal ; L ; Andromeda 
+ 0.79333330 ; -25.28333330 ; Gal ; L ; Sculptor Galaxy
+ 0.88000000 ; -72.83333330 ; Gal ; L ; Small Magellanic Cloud
+ 0.88333333 ; +56.37000000 ; Neb ; R ; Pacman
+ 1.56500000 ; +30.65000000 ; Gal ; L ; M33 
+ 1.61670000 ; +15.78330000 ; Gal ; L ; M74
+ 1.70500000 ; +51.56666670 ; PN  ; L ; Little Dumbbell 
+ 2.31666670 ; +57.15000000 ; OC  ; L ; Double Cluster
+ 3.78333000 ; +24.11667000 ; OC  ; L ; Pleiades 
+ 4.01166670 ; +36.61666670 ; Neb ; L ; California 
+ 4.38166670 ; +19.53333330 ; Neb ; R ; Hind's Variable Nebula
+ 5.11500000 ;  -7.21666670 ; Neb ; L ; Witch Head 
+ 5.39333333 ; -69.75000000 ; Gal ; R ; Large Magellanic Cloud
+ 5.57500000 ; +22.01666670 ; SNR ; R ; Crab 
+ 5.59000000 ;  -5.45000000 ; Neb ; L ; Orion Nebula 
+ 5.64333330 ; -69.08333330 ; Neb ; L ; Tarantula 
+ 5.68166666 ;  -2.46666666 ; Neb ; L ; Horsehead 
+ 6.54000000 ;  +4.86666670 ; Neb ; L ; Rosette 
+ 6.65333330 ;  +8.73333330 ; Neb ; L ; Hubble's Variable Nebula
+ 6.68500000 ;  +9.88333330 ; Neb ; R ; Cone 
+ 7.19000000 ; +71.83333333 ; Neb ; L ; Integral Sign
+ 7.48333333 ; +13.25000000 ; PN  ; L ; Medusa 
+ 7.48666670 ; +20.91666670 ; PN  ; L ; Eskimo 
+ 7.63499999 ; +38.88333333 ; GC  ; L ; Intergalactic Wanderer
+ 8.50000000 ; -45.00000000 ; Neb ; R ; Gum Nebula
+ 8.56666666 ; -44.00000000 ; SNR ; L ; Vela SNR
+ 8.66833330 ; +19.98333330 ; OC  ; L ; Beehive 
+ 8.92666670 ; +58.73333330 ; Gal ; L ; Helix Galaxy
+ 9.92666670 ; +69.06666670 ; Gal ; L ; Bode's Galaxies (M81/M82)
+10.08666670 ;  -7.71666670 ; Gal ; L ; Spindle Galaxy
+10.11666670 ; -40.43333330 ; PN  ; L ; Eight-burst Planetary
+10.41333330 ; -18.63333330 ; PN  ; L ; Ghost of Jupiter
+10.73000000 ; -59.86666670 ; ??? ; L ; Eta Carinae Nebula
+11.24666670 ; +55.01666670 ; PN  ; R ; Owl 
+11.31500000 ; +13.08333330 ; Gal ; L ; Leo Trio 
+11.62833330 ; +22.01666670 ; ??? ; L ; Copeland's Septet
+12.03166670 ; -18.86666670 ; Gal ; L ; Antennae
+12.48522222 ;  +2.05194444 ; ??? ; R ; QSO 3C 273
+12.50000000 ; +13.50000000 ; ??? ; R ; Markarian's Chain
+12.50833330 ; +41.70000000 ; Gal ; L ; Cocoon 
+12.51333333 ; +12.38333333 ; Gal ; L ; M87
+12.60500000 ; +25.98333333 ; Gal ; R ; NGC 4565
+12.60833330 ; +11.25000000 ; ??? ; R ; Siamese Twins
+12.66666670 ; -11.61666670 ; Gal ; L ; Sombrero 
+12.76833330 ; +30.73333330 ; Gal ; L ; Mice 
+12.85000000 ; -63.00000000 ; Neb ; R ; Coal Sack
+12.89333330 ; -60.33333330 ; OC  ; R ; Jewel Box
+12.94500000 ; +21.68333330 ; Gal ; L ; Blackeye 
+12.99666666 ; +27.96666666 ; ??? ; L ; Coma Cluster
+13.26333330 ; +42.03333330 ; Gal ; L ; Sunflower 
+13.42500000 ; -43.01666670 ; Gal ; R ; Centaurus A 
+13.44666670 ; -47.48333330 ; GC  ; R ; Omega Centauri
+13.49833330 ; +47.20000000 ; Gal ; R ; Whirlpool 
+14.22000000 ; -65.33333333 ; Gal ; L ; Circinus Galaxy
+15.31670000 ;  +2.08333333 ; GC  ; L ; M5
+15.98666670 ; +20.75000000 ; ??? ; L ; Seyfert's Sextet
+16.28716666 ; -51.98833333 ; PN  ; L ; Ant 
+16.42666670 ; -23.43333330 ; Neb ; L ; Rho Ophiuchi Nebula
+16.69500000 ; +36.46666670 ; GC  ; L ; Hercules Cluster 
+17.39166666 ; -23.63333333 ; Neb ; L ; Snake
+17.76111111 ; -29.00777778 ; ??? ; L ; Sgr A
+17.97666670 ; +66.63333330 ; PN  ; L ; Cat's Eye 
+18.03833330 ; -23.03333330 ; Neb ; L ; Trifid 
+18.06333330 ; -24.38333330 ; Neb ; R ; Lagoon 
+18.31333330 ; -13.78333330 ; Neb ; R ; Eagle 
+18.34666670 ; -16.18333330 ; Neb ; L ; Swan 
+18.85166670 ;  -6.26666670 ; OC  ; L ; Wild Duck 
+18.89333330 ; +33.03333330 ; PN  ; L ; Ring 
+19.42333333 ; +20.18333333 ; OC  ; L ; Coat Hanger
+19.74666670 ; +50.51666670 ; PN  ; L ; Blinking Planetary
+19.99333330 ; +22.71666670 ; PN  ; L ; Dumbbell 
+20.20000000 ; +38.35000000 ; Neb ; L ; Crescent 
+20.43833333 ; +40.11666670 ; Neb ; L ; Butterfly Nebula
+20.76166670 ; +30.71666670 ; SNR ; L ; Veil 
+20.79666670 ; +44.36666670 ; Neb ; R ; Pelican 
+20.98000000 ; +44.33333330 ; Neb ; L ; North American Nebula
+21.03849999 ; +36.69333333 ; PN  ; L ; Egg 
+21.07000000 ; -11.36666670 ; PN  ; R ; Saturn Nebula
+21.50000000 ; +12.16666667 ; GC  ; L ; M15
+21.55000000 ;  +0.81670000 ; GC  ; L ; M2
+21.61833333 ; +57.48333333 ; Neb ; L ; Elephant Trunk
+21.89000000 ; +47.26666670 ; Neb ; L ; Cocoon 
+22.49333330 ; -20.80000000 ; PN  ; L ; Helix 
+22.60000000 ; +33.96666670 ; ??? ; L ; Stephan's Quintet
+22.67500000 ;  +3.35833333 ; ??? ; L ; Einstein's Cross
+22.94666666 ; +62.61666666 ; Neb ; L ; Cave 
+23.34500000 ; +61.20000000 ; Neb ; L ; Bubble 
+23.43166670 ; +42.55000000 ; PN  ; L ; Blue Snowball
+23.62833333 ; +30.13333333 ; Gal ; L ; Barbon's Galaxy
