@@ -100,7 +100,3 @@ The 3D effect is achieved by:
 4. Cross-eye or parallel viewing reveals true 3D depth
 
 Stars closer to Earth show greater parallax shift, creating an accurate representation of stellar distances.
-
-## License
-
-Based on original work by Robert Vanderbei, Princeton University.
