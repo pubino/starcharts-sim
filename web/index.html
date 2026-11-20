@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Star Charts</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow"><a href="https://pubino.github.io/vanderbei-apps/#starcharts-sim">Vanderbei’s applications</a> · Princeton University</p>
+      <h1>Star Charts</h1>
+      <p class="intro">Explore the original Constellations3D charts. Nearby stars shift farther between the two views.</p>
+    </header>
+    <section class="panel" aria-labelledby="chart-title">
+      <h2 id="chart-title">Stereoscopic chart</h2>
+      <form id="settings">
+        <fieldset id="inputs" disabled>
+          <div class="chart-controls">
+            <label class="field">Constellation<select id="chart"></select></label>
+            <label class="field">Parallax factor<input id="stereo" type="number" min="-10" max="10" step="any" value="0.1" required></label>
+            <label class="field">Sun distance (pc)<input id="sun" type="number" min="0" max="100000" step="any" value="15" required></label>
+          </div>
+          <div class="toolbar">
+            <div class="actions">
+              <button id="previous" type="button" class="secondary">Previous</button>
+              <button id="next" type="button" class="secondary">Next</button>
+              <button id="plot" type="submit">Show chart</button>
+            </div>
+            <div class="switches">
+              <label><input id="lines" type="checkbox" checked> Lines and grid</label>
+              <label><input id="nebulae" type="checkbox" checked> Deep-sky objects</label>
+              <label><input id="milky" type="checkbox" checked> Milky Way</label>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+      <p id="status" class="hint" role="status">Loading the star catalog…</p>
+      <p id="error" role="alert" hidden></p>
+      <button id="retry" type="button" class="secondary" hidden>Reload</button>
+      <div class="stereo" aria-label="Left and right eye views">
+        <figure>
+          <canvas id="left" width="560" height="560" role="img" aria-label="Left-eye star chart"></canvas>
+          <figcaption>Left eye</figcaption>
+        </figure>
+        <figure>
+          <canvas id="right" width="560" height="560" role="img" aria-label="Right-eye star chart"></canvas>
+          <figcaption>Right eye</figcaption>
+        </figure>
+      </div>
+    </section>
+    <footer>
+      <p>Based on Robert Vanderbei’s original Java application and bundled star catalog. Python runs in your browser via
+        <a href="https://pyodide.org/">Pyodide</a>. <a href="https://github.com/pubino/starcharts-sim">Source on GitHub</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -14,3 +14,10 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Browser and Python development
+.env*
+node_modules/
+__pycache__/
+*.db
+.venv/

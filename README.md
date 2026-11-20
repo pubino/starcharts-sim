@@ -1,5 +1,36 @@
 # Star Charts - 3D Constellation Viewer
 
+[Run in your browser](https://pubino.github.io/starcharts-sim/).
+
+The browser includes all 89 original chart entries and the bundled star,
+constellation, Milky Way, and deep-sky data. Python applies the Java
+gnomonic projection, observer-distance magnitude correction, and opposite
+horizontal parallax offsets for the two eyes. A parallax factor of zero
+produces identical views. The Milky Way layer can be switched off.
+
+The Python model runs in a Pyodide worker. The test suite compares it with
+the original Java app and exercises the browser controls.
+
+### Browser development
+
+```sh
+docker-compose up --build preview
+# Open http://localhost:8000
+docker-compose run --build --rm js-check
+docker-compose run --build --rm test
+```
+
+For a local test with JDK 25, uv and Node installed:
+
+```sh
+uv sync --locked --python 3.13.12
+uv run python scripts/build_site.py
+uv run playwright install --only-shell chromium
+uv run python -m unittest discover -s tests -v
+npm ci
+npm run check
+```
+
 Part of [Prof. Robert Vanderbei's Java Applications](https://pubino.github.io/vanderbei-apps#starcharts-sim).
 
 A Java application for visualizing constellations in 3D with stereoscopic parallax effects by Prof. Robert Vanderbei, Princeton University.
